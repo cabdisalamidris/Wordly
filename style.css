@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    display: flex;
+    max-height: 100vh;
+    justify-content: center;
+    align-content: center;
+    background-color:burlywood;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+.container{
+    background-color: rgba(255 255 255 3);
+    padding: 28px;
+    margin: 10px;
+    border-radius: 7px;
+    box-shadow: 0 10px 10px rgba(0 0 0 3);
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    font-size: 20;
+    font-weight: 500;
+
+    
+}
+.header{
+    font-size: 28px;
+}
+.input{
+    height: 53px;
+    width: 300px;
+    background-color:rgba( 255 255 255 8);
+    border-color: rgba( 255 255 255 5);
+    font-size: 16px;
+    padding: 0 42px;
+    border-radius: 5px;
+
+}
+.searchBtn{
+    padding: 8px 12px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+.meaning-cotainer{
+    display: block;
+}
